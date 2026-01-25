@@ -33,8 +33,8 @@ This project is a high-aesthetic web calculator that utilizes **Glassmorphism**â
 ### ðŸ“¥ Deployment & Installation
 
 1. **Clone the repository:**
-    ```bash
-   git clone [https://github.com/primestudio149-lang/glassmorphism-calculator.git](https://github.com/primestudio149-lang/glassmorphism-calculator.git)
+     ```bash
+   **git clone**  [https://github.com/primestudio149-lang/glassmorphism-calculator.git](https://github.com/primestudio149-lang/glassmorphism-calculator.git)
 2. **Run Locally:** Open index.html in any modern web browser.
 
 
